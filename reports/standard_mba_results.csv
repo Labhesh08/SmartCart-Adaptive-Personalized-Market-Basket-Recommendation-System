@@ -1,0 +1,5 @@
+model_name,precision@3,recall@3,f1@3,hitrate@3,precision@5,recall@5,f1@5,hitrate@5,precision@10,recall@10,f1@10,hitrate@10,user_coverage_pct,catalog_coverage_pct,rule_coverage_pct,avg_latency_ms,max_latency_ms
+MODEL A: Global Popularity,0.0051,0.0154,0.0077,0.0154,0.0039,0.0196,0.0065,0.0196,0.0035,0.0353,0.0064,0.0353,100.0,1.1,0.0,0.006,0.198
+MODEL B: MBA Confidence,0.0351,0.1054,0.0527,0.1054,0.0254,0.127,0.0423,0.127,0.0154,0.1542,0.028,0.1542,100.0,7.57,83.1,0.591,7.622
+MODEL C: MBA Lift,0.0306,0.0917,0.0458,0.0917,0.0239,0.1194,0.0398,0.1194,0.0148,0.148,0.0269,0.148,100.0,8.16,83.1,0.625,51.605
+MODEL D: MBA Combined (Conf x Lift),0.0338,0.1015,0.0507,0.1015,0.0247,0.1234,0.0411,0.1234,0.0154,0.1545,0.0281,0.1545,100.0,8.13,83.1,0.753,602.852

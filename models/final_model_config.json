@@ -1,0 +1,26 @@
+{
+  "selected_model": "MODEL_H: MODEL H: Full Adaptive Model",
+  "model_architecture": "Association Rules + Personal Affinity + Recency Decay + Complementarity - Redundancy Penalty",
+  "weights": {
+    "w_assoc": 0.5,
+    "w_personal": 0.2,
+    "w_recency": 0.15,
+    "w_comp": 0.1,
+    "w_redundancy": 0.05
+  },
+  "lambda_recency": 0.05,
+  "support_threshold": 0.008,
+  "confidence_threshold": 0.1,
+  "lift_threshold": 1.0,
+  "evaluation_split_dates": {
+    "train_cutoff": "2011-10-01",
+    "val_cutoff": "2011-11-01"  
+  },
+  "random_seed": 42,
+  "test_performance": {
+    "f1_at_5": 0.0422,
+    "precision_at_5": 0.0253,
+    "recall_at_5": 0.1267,
+    "hitrate_at_5": 0.1267
+  }
+}

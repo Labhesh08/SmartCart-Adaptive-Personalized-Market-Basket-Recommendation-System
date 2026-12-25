@@ -1,0 +1,38 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing & Coverage Cache
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+
+# Environment Secrets
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# Backups & Archives
+*.zip
+*.bak
+
+# Development Scratch Scripts
+scratch/
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

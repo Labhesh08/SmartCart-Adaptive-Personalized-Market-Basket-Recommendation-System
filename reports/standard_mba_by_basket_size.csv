@@ -1,0 +1,5 @@
+model_name,basket_group,test_cases_count,precision@5,recall@5,f1@5,hitrate@5
+MODEL B: MBA Confidence,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL B: MBA Confidence,Basket Size = 2–5,508,0.0303,0.1516,0.0505,0.1516
+MODEL B: MBA Confidence,Basket Size = 6–10,575,0.0341,0.1704,0.0568,0.1704
+MODEL B: MBA Confidence,Basket Size > 10,2242,0.0244,0.1218,0.0406,0.1218

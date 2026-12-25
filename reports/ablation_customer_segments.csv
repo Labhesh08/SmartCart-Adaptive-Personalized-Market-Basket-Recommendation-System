@@ -1,0 +1,28 @@
+model,model_key,segment,test_cases,precision@5,recall@5,f1@5,hitrate@5
+MODEL A: Global Popularity,MODEL_A,Highly Active Customers (>5 purchases),1459,0.0037,0.0185,0.0062,0.0185
+MODEL A: Global Popularity,MODEL_A,One-time Customers (1 purchase),1066,0.0023,0.0113,0.0038,0.0113
+MODEL A: Global Popularity,MODEL_A,Repeat Customers (2–5 purchases),1042,0.0048,0.024,0.008,0.024
+MODEL B: Standard MBA,MODEL_B,Highly Active Customers (>5 purchases),1459,0.0252,0.1261,0.042,0.1261
+MODEL B: Standard MBA,MODEL_B,One-time Customers (1 purchase),1066,0.0191,0.0957,0.0319,0.0957
+MODEL B: Standard MBA,MODEL_B,Repeat Customers (2–5 purchases),1042,0.0251,0.1257,0.0419,0.1257
+MODEL C: MBA + Personalization,MODEL_C,Highly Active Customers (>5 purchases),1459,0.0266,0.133,0.0443,0.133
+MODEL C: MBA + Personalization,MODEL_C,One-time Customers (1 purchase),1066,0.0186,0.0929,0.031,0.0929
+MODEL C: MBA + Personalization,MODEL_C,Repeat Customers (2–5 purchases),1042,0.0282,0.1411,0.047,0.1411
+MODEL D: MBA + Personalization + Recency,MODEL_D,Highly Active Customers (>5 purchases),1459,0.0277,0.1385,0.0462,0.1385
+MODEL D: MBA + Personalization + Recency,MODEL_D,One-time Customers (1 purchase),1066,0.0182,0.091,0.0303,0.091
+MODEL D: MBA + Personalization + Recency,MODEL_D,Repeat Customers (2–5 purchases),1042,0.0276,0.1382,0.0461,0.1382
+MODEL E: MBA + Personalization + Complementarity,MODEL_E,Highly Active Customers (>5 purchases),1459,0.0274,0.1371,0.0457,0.1371
+MODEL E: MBA + Personalization + Complementarity,MODEL_E,One-time Customers (1 purchase),1066,0.0186,0.0929,0.031,0.0929
+MODEL E: MBA + Personalization + Complementarity,MODEL_E,Repeat Customers (2–5 purchases),1042,0.0274,0.1372,0.0457,0.1372
+MODEL F: MBA + Personalization + Redundancy,MODEL_F,Highly Active Customers (>5 purchases),1459,0.027,0.135,0.045,0.135
+MODEL F: MBA + Personalization + Redundancy,MODEL_F,One-time Customers (1 purchase),1066,0.0182,0.091,0.0303,0.091
+MODEL F: MBA + Personalization + Redundancy,MODEL_F,Repeat Customers (2–5 purchases),1042,0.0282,0.1411,0.047,0.1411
+MODEL G: MBA + Pers + Recency + Comp,MODEL_G,Highly Active Customers (>5 purchases),1459,0.0278,0.1391,0.0464,0.1391
+MODEL G: MBA + Pers + Recency + Comp,MODEL_G,One-time Customers (1 purchase),1066,0.0188,0.0938,0.0313,0.0938
+MODEL G: MBA + Pers + Recency + Comp,MODEL_G,Repeat Customers (2–5 purchases),1042,0.0282,0.1411,0.047,0.1411
+MODEL H: Full Adaptive Model,MODEL_H,Highly Active Customers (>5 purchases),1459,0.0277,0.1385,0.0462,0.1385
+MODEL H: Full Adaptive Model,MODEL_H,One-time Customers (1 purchase),1066,0.0191,0.0957,0.0319,0.0957
+MODEL H: Full Adaptive Model,MODEL_H,Repeat Customers (2–5 purchases),1042,0.0284,0.142,0.0473,0.142
+MODEL I: Full Adaptive + Context,MODEL_I,Highly Active Customers (>5 purchases),1459,0.028,0.1398,0.0466,0.1398
+MODEL I: Full Adaptive + Context,MODEL_I,One-time Customers (1 purchase),1066,0.0186,0.0929,0.031,0.0929
+MODEL I: Full Adaptive + Context,MODEL_I,Repeat Customers (2–5 purchases),1042,0.0276,0.1382,0.0461,0.1382

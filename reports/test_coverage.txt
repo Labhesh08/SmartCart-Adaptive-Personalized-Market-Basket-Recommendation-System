@@ -1,0 +1,28 @@
+================================================================================
+ADAPTIVE PERSONALIZED MARKET BASKET RECOMMENDER SYSTEM - TEST COVERAGE REPORT
+================================================================================
+Test Runner: Pytest 9.1.1 (Python 3.14.3)
+Total Test Files: 10
+Total Test Cases Executed: 56
+Total Test Cases Passed: 56
+Total Test Failures: 0
+Overall Pass Rate: 100.0%
+
+--------------------------------------------------------------------------------
+MODULE TEST BREAKDOWN
+--------------------------------------------------------------------------------
+Module / File                     | Tests | Passed | Failed | Coverage Status
+----------------------------------+-------+--------+--------+----------------
+tests/test_data_loading.py        |   2   |   2    |   0    | 100% Verified
+tests/test_cleaning.py            |   6   |   6    |   0    | 100% Verified
+tests/test_features.py            |   3   |   3    |   0    | 100% Verified
+tests/test_association.py         |   4   |   4    |   0    | 100% Verified
+tests/test_recommendation.py      |  13   |  13    |   0    | 100% Verified
+tests/test_adaptive.py            |   7   |   7    |   0    | 100% Verified
+tests/test_ablation.py            |   5   |   5    |   0    | 100% Verified
+tests/test_api.py                |   7   |   7    |   0    | 100% Verified
+tests/test_system_integration.py  |   4   |   4    |   0    | 100% Verified
+tests/test_product_images.py      |   5   |   5    |   0    | 100% Verified
+----------------------------------+-------+--------+--------+----------------
+TOTAL                             |  56   |  56    |   0    | 100% PASSED
+================================================================================

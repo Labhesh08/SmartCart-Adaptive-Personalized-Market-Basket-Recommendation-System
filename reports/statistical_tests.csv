@@ -1,0 +1,4 @@
+comparison,test_type,stat_value,p_value,effect_size_r,is_significant_alpha_05,mean_diff,95_ci
+Standard MBA vs. Personalized MBA (F1@5),Paired Wilcoxon Signed-Rank Test,1564.0,0.015906444101703374,0.3736,True,0.0021,"[0.0004, 0.0039]"
+Standard MBA vs. Full Adaptive Model (F1@5),Paired Wilcoxon Signed-Rank Test,2320.0,0.0010994160521898037,0.3478,True,0.0033,"[0.0013, 0.0052]"
+Standard MBA vs. Full Adaptive Model (HitRate@5),McNemar's Chi-Square Test,10.0522,0.0015216827001912625,N/A,True,0.0098,"Gains: 75, Losses: 40"

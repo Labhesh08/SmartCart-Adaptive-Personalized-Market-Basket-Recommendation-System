@@ -1,0 +1,23 @@
+Invoice_Number,Product_ID,Product_Name,Quantity,Price,Shopper_ID,Date,Country
+INV6001,B101,Hardcover Bestseller Fiction Novel,1,24.99,601,2024-02-01 12:15:00,London
+INV6001,B102,Engraved Metal Bookmark,1,7.5,601,2024-02-01 12:15:00,London
+INV6001,B103,Clip-On LED Book Reading Light,1,14.99,601,2024-02-01 12:15:00,London
+INV6002,B104,Dotted Grid Hardcover Journal A5,1,16.5,602,2024-02-02 14:00:00,Oxford
+INV6002,B105,Fine Point Gel Ink Pens 5-Pack,1,9.99,602,2024-02-02 14:00:00,Oxford
+INV6002,B107,Dual-Tip Pastel Highlighters 6-Pack,1,8.99,602,2024-02-02 14:00:00,Oxford
+INV6002,B106,Pastel Aesthetic Sticky Notes Set,1,6.25,602,2024-02-02 14:00:00,Oxford
+INV6003,B104,Dotted Grid Hardcover Journal A5,1,16.5,603,2024-02-03 16:30:00,Cambridge
+INV6003,B105,Fine Point Gel Ink Pens 5-Pack,2,9.99,603,2024-02-03 16:30:00,Cambridge
+INV6003,B108,Ceramic Desk Pen Holder,1,12.0,603,2024-02-03 16:30:00,Cambridge
+INV6004,B101,Hardcover Bestseller Fiction Novel,1,24.99,604,2024-02-04 11:20:00,London
+INV6004,B102,Engraved Metal Bookmark,2,7.5,604,2024-02-04 11:20:00,London
+INV6005,B104,Dotted Grid Hardcover Journal A5,1,16.5,605,2024-02-05 13:45:00,Oxford
+INV6005,B105,Fine Point Gel Ink Pens 5-Pack,1,9.99,605,2024-02-05 13:45:00,Oxford
+INV6005,B107,Dual-Tip Pastel Highlighters 6-Pack,1,8.99,605,2024-02-05 13:45:00,Oxford
+INV6006,B101,Hardcover Bestseller Fiction Novel,1,24.99,606,2024-02-06 17:10:00,London
+INV6006,B103,Clip-On LED Book Reading Light,1,14.99,606,2024-02-06 17:10:00,London
+INV6007,B104,Dotted Grid Hardcover Journal A5,2,16.5,607,2024-02-07 10:30:00,Cambridge
+INV6007,B108,Ceramic Desk Pen Holder,1,12.0,607,2024-02-07 10:30:00,Cambridge
+INV6008,B105,Fine Point Gel Ink Pens 5-Pack,1,9.99,608,2024-02-08 15:50:00,Oxford
+INV6008,B106,Pastel Aesthetic Sticky Notes Set,2,6.25,608,2024-02-08 15:50:00,Oxford
+INV6008,B107,Dual-Tip Pastel Highlighters 6-Pack,1,8.99,608,2024-02-08 15:50:00,Oxford

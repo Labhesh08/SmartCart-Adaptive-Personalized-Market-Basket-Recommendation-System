@@ -1,0 +1,46 @@
+Transaction_ID,Item_Code,Item_Name,Quantity,Price,User_ID,Date,Region
+TX1001,E101,Wireless Ergonomic Mouse,2,24.99,901,2024-02-01 10:15:00,North America
+TX1001,E102,Mechanical Gaming Keyboard,1,79.99,901,2024-02-01 10:15:00,North America
+TX1001,E103,RGB Gaming Mousepad,1,14.99,901,2024-02-01 10:15:00,North America
+TX1002,E101,Wireless Ergonomic Mouse,1,24.99,902,2024-02-02 11:30:00,Europe
+TX1002,E103,RGB Gaming Mousepad,2,14.99,902,2024-02-02 11:30:00,Europe
+TX1003,E104,Noise Cancelling Headphones,1,129.99,903,2024-02-03 14:00:00,North America
+TX1003,E105,Headphone Desktop Stand,1,19.99,903,2024-02-03 14:00:00,North America
+TX1003,E106,Audio Jack Adapter Cable,2,8.99,903,2024-02-03 14:00:00,North America
+TX1004,E101,Wireless Ergonomic Mouse,1,24.99,904,2024-02-04 09:45:00,Asia
+TX1004,E102,Mechanical Gaming Keyboard,1,79.99,904,2024-02-04 09:45:00,Asia
+TX1005,E104,Noise Cancelling Headphones,1,129.99,905,2024-02-05 16:20:00,Europe
+TX1005,E105,Headphone Desktop Stand,1,19.99,905,2024-02-05 16:20:00,Europe
+TX1006,E107,USB-C Multiport Docking Hub,1,45.0,906,2024-02-06 12:10:00,North America
+TX1006,E108,Braided 100W USB-C Cable,2,12.5,906,2024-02-06 12:10:00,North America
+TX1006,E101,Wireless Ergonomic Mouse,1,24.99,906,2024-02-06 12:10:00,North America
+TX1007,E107,USB-C Multiport Docking Hub,1,45.0,901,2024-02-07 15:30:00,North America
+TX1007,E108,Braided 100W USB-C Cable,1,12.5,901,2024-02-07 15:30:00,North America
+TX1008,E102,Mechanical Gaming Keyboard,1,79.99,907,2024-02-08 17:00:00,Europe
+TX1008,E103,RGB Gaming Mousepad,1,14.99,907,2024-02-08 17:00:00,Europe
+TX1009,E104,Noise Cancelling Headphones,1,129.99,901,2024-02-09 11:15:00,North America
+TX1009,E105,Headphone Desktop Stand,1,19.99,901,2024-02-09 11:15:00,North America
+TX1010,E101,Wireless Ergonomic Mouse,1,24.99,908,2024-02-10 13:40:00,Asia
+TX1010,E102,Mechanical Gaming Keyboard,1,79.99,908,2024-02-10 13:40:00,Asia
+TX1010,E103,RGB Gaming Mousepad,1,14.99,908,2024-02-10 13:40:00,Asia
+TX1011,E109,4K Ultra-HD Webcam,1,69.99,909,2024-02-11 10:00:00,North America
+TX1011,E110,Adjustable Webcam Tripod,1,15.99,909,2024-02-11 10:00:00,North America
+TX1011,E107,USB-C Multiport Docking Hub,1,45.0,909,2024-02-11 10:00:00,North America
+TX1012,E109,4K Ultra-HD Webcam,1,69.99,910,2024-02-12 14:20:00,Europe
+TX1012,E110,Adjustable Webcam Tripod,1,15.99,910,2024-02-12 14:20:00,Europe
+TX1013,E101,Wireless Ergonomic Mouse,1,24.99,911,2024-02-13 16:45:00,North America
+TX1013,E112,Laptop Cooling Pad,1,32.0,911,2024-02-13 16:45:00,North America
+TX1013,E107,USB-C Multiport Docking Hub,1,45.0,911,2024-02-13 16:45:00,North America
+TX1014,E109,4K Ultra-HD Webcam,1,69.99,912,2024-02-14 09:30:00,Asia
+TX1014,E104,Noise Cancelling Headphones,1,129.99,912,2024-02-14 09:30:00,Asia
+TX1014,E111,Bluetooth Presentation Remote,1,29.99,912,2024-02-14 09:30:00,Asia
+TX1015,E107,USB-C Multiport Docking Hub,1,45.0,913,2024-02-15 11:15:00,Europe
+TX1015,E108,Braided 100W USB-C Cable,2,12.5,913,2024-02-15 11:15:00,Europe
+TX1016,E101,Wireless Ergonomic Mouse,1,24.99,903,2024-02-16 13:00:00,North America
+TX1016,E102,Mechanical Gaming Keyboard,1,79.99,903,2024-02-16 13:00:00,North America
+TX1016,E103,RGB Gaming Mousepad,1,14.99,903,2024-02-16 13:00:00,North America
+TX1017,E104,Noise Cancelling Headphones,1,129.99,914,2024-02-17 15:10:00,Europe
+TX1017,E105,Headphone Desktop Stand,1,19.99,914,2024-02-17 15:10:00,Europe
+TX1017,E106,Audio Jack Adapter Cable,1,8.99,914,2024-02-17 15:10:00,Europe
+TX1018,E109,4K Ultra-HD Webcam,1,69.99,915,2024-02-18 10:45:00,North America
+TX1018,E110,Adjustable Webcam Tripod,1,15.99,915,2024-02-18 10:45:00,North America

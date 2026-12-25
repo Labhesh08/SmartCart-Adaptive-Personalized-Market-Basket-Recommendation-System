@@ -1,0 +1,24 @@
+Receipt_ID,Item_ID,Item_Name,Quantity,Price,User_ID,Date,Region
+REC4001,W101,Daily Multivitamin Complex 90ct,1,18.5,301,2024-02-01 09:30:00,Downtown
+REC4001,W102,Wild Alaskan Omega-3 Fish Oil,1,22.0,301,2024-02-01 09:30:00,Downtown
+REC4001,W103,Vitamin D3 + K2 Bone Support,1,15.0,301,2024-02-01 09:30:00,Downtown
+REC4002,W104,Whey Protein Powder Vanilla 2lb,1,34.99,302,2024-02-02 11:15:00,Uptown
+REC4002,W105,BPA-Free Shaker Bottle 24oz,1,8.99,302,2024-02-02 11:15:00,Uptown
+REC4002,W101,Daily Multivitamin Complex 90ct,1,18.5,302,2024-02-02 11:15:00,Uptown
+REC4003,W106,Hydrating Facial Cleanser 200ml,1,14.5,303,2024-02-03 14:00:00,Suburbs
+REC4003,W107,Daily Moisturizing Face Lotion SPF 30,1,18.0,303,2024-02-03 14:00:00,Suburbs
+REC4003,W108,Broad Spectrum Sunscreen SPF 50,1,16.0,303,2024-02-03 14:00:00,Suburbs
+REC4004,W109,Soothing Lavender Herbal Sleep Tea,2,7.5,304,2024-02-04 18:20:00,Downtown
+REC4004,W110,Melatonin 5mg Sleep Gummies,1,12.0,304,2024-02-04 18:20:00,Downtown
+REC4005,W101,Daily Multivitamin Complex 90ct,1,18.5,305,2024-02-05 10:45:00,Uptown
+REC4005,W102,Wild Alaskan Omega-3 Fish Oil,1,22.0,305,2024-02-05 10:45:00,Uptown
+REC4006,W106,Hydrating Facial Cleanser 200ml,1,14.5,306,2024-02-06 15:30:00,Downtown
+REC4006,W107,Daily Moisturizing Face Lotion SPF 30,1,18.0,306,2024-02-06 15:30:00,Downtown
+REC4007,W104,Whey Protein Powder Vanilla 2lb,2,34.99,307,2024-02-07 12:10:00,Suburbs
+REC4007,W105,BPA-Free Shaker Bottle 24oz,1,8.99,307,2024-02-07 12:10:00,Suburbs
+REC4008,W109,Soothing Lavender Herbal Sleep Tea,1,7.5,308,2024-02-08 19:40:00,Downtown
+REC4008,W110,Melatonin 5mg Sleep Gummies,2,12.0,308,2024-02-08 19:40:00,Downtown
+REC4009,W101,Daily Multivitamin Complex 90ct,1,18.5,301,2024-02-09 11:00:00,Downtown
+REC4009,W103,Vitamin D3 + K2 Bone Support,1,15.0,301,2024-02-09 11:00:00,Downtown
+REC4010,W106,Hydrating Facial Cleanser 200ml,1,14.5,309,2024-02-10 16:15:00,Uptown
+REC4010,W108,Broad Spectrum Sunscreen SPF 50,1,16.0,309,2024-02-10 16:15:00,Uptown

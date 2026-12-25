@@ -1,0 +1,4 @@
+customer_segment,test_cases_count,precision@5,recall@5,f1@5,hitrate@5
+Highly Active Customers (>5 purchases),1459,0.0292,0.146,0.0487,0.146
+One-time Customers (1 purchase),1066,0.0212,0.106,0.0353,0.106
+Repeat Customers (2–5 purchases),1042,0.0292,0.1459,0.0486,0.1459

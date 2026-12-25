@@ -1,0 +1,4 @@
+model_name,rule_length_group,test_cases_count,precision@5,recall@5,f1@5,hitrate@5
+MODEL B: MBA Confidence,1-item Antecedent,393,0.0142,0.0712,0.0237,0.0712
+MODEL B: MBA Confidence,2-item Antecedent,129,0.031,0.155,0.0517,0.155
+MODEL B: MBA Confidence,3+ item Antecedent,3045,0.0266,0.133,0.0443,0.133

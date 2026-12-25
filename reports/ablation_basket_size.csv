@@ -1,0 +1,37 @@
+model,model_key,basket_group,test_cases,precision@5,recall@5,f1@5,hitrate@5
+MODEL A: Global Popularity,MODEL_A,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL A: Global Popularity,MODEL_A,Basket Size = 2–5,508,0.0043,0.0217,0.0072,0.0217
+MODEL A: Global Popularity,MODEL_A,Basket Size = 6–10,575,0.0035,0.0174,0.0058,0.0174
+MODEL A: Global Popularity,MODEL_A,Basket Size > 10,2242,0.0034,0.0169,0.0056,0.0169
+MODEL B: Standard MBA,MODEL_B,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL B: Standard MBA,MODEL_B,Basket Size = 2–5,508,0.0268,0.1339,0.0446,0.1339
+MODEL B: Standard MBA,MODEL_B,Basket Size = 6–10,575,0.0303,0.1513,0.0504,0.1513
+MODEL B: Standard MBA,MODEL_B,Basket Size > 10,2242,0.0229,0.1146,0.0382,0.1146
+MODEL C: MBA + Personalization,MODEL_C,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL C: MBA + Personalization,MODEL_C,Basket Size = 2–5,508,0.0291,0.1457,0.0486,0.1457
+MODEL C: MBA + Personalization,MODEL_C,Basket Size = 6–10,575,0.032,0.16,0.0533,0.16
+MODEL C: MBA + Personalization,MODEL_C,Basket Size > 10,2242,0.024,0.12,0.04,0.12
+MODEL D: MBA + Personalization + Recency,MODEL_D,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL D: MBA + Personalization + Recency,MODEL_D,Basket Size = 2–5,508,0.0295,0.1476,0.0492,0.1476
+MODEL D: MBA + Personalization + Recency,MODEL_D,Basket Size = 6–10,575,0.0327,0.1635,0.0545,0.1635
+MODEL D: MBA + Personalization + Recency,MODEL_D,Basket Size > 10,2242,0.024,0.12,0.04,0.12
+MODEL E: MBA + Personalization + Complementarity,MODEL_E,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL E: MBA + Personalization + Complementarity,MODEL_E,Basket Size = 2–5,508,0.0291,0.1457,0.0486,0.1457
+MODEL E: MBA + Personalization + Complementarity,MODEL_E,Basket Size = 6–10,575,0.0323,0.1617,0.0539,0.1617
+MODEL E: MBA + Personalization + Complementarity,MODEL_E,Basket Size > 10,2242,0.0241,0.1204,0.0401,0.1204
+MODEL F: MBA + Personalization + Redundancy,MODEL_F,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL F: MBA + Personalization + Redundancy,MODEL_F,Basket Size = 2–5,508,0.0291,0.1457,0.0486,0.1457
+MODEL F: MBA + Personalization + Redundancy,MODEL_F,Basket Size = 6–10,575,0.0313,0.1565,0.0522,0.1565
+MODEL F: MBA + Personalization + Redundancy,MODEL_F,Basket Size > 10,2242,0.0243,0.1213,0.0404,0.1213
+MODEL G: MBA + Pers + Recency + Comp,MODEL_G,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL G: MBA + Pers + Recency + Comp,MODEL_G,Basket Size = 2–5,508,0.0299,0.1496,0.0499,0.1496
+MODEL G: MBA + Pers + Recency + Comp,MODEL_G,Basket Size = 6–10,575,0.0327,0.1635,0.0545,0.1635
+MODEL G: MBA + Pers + Recency + Comp,MODEL_G,Basket Size > 10,2242,0.0245,0.1227,0.0409,0.1227
+MODEL H: Full Adaptive Model,MODEL_H,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL H: Full Adaptive Model,MODEL_H,Basket Size = 2–5,508,0.0303,0.1516,0.0505,0.1516
+MODEL H: Full Adaptive Model,MODEL_H,Basket Size = 6–10,575,0.0337,0.1687,0.0562,0.1687
+MODEL H: Full Adaptive Model,MODEL_H,Basket Size > 10,2242,0.0244,0.1218,0.0406,0.1218
+MODEL I: Full Adaptive + Context,MODEL_I,Basket Size = 1,242,0.0041,0.0207,0.0069,0.0207
+MODEL I: Full Adaptive + Context,MODEL_I,Basket Size = 2–5,508,0.0299,0.1496,0.0499,0.1496
+MODEL I: Full Adaptive + Context,MODEL_I,Basket Size = 6–10,575,0.0327,0.1635,0.0545,0.1635
+MODEL I: Full Adaptive + Context,MODEL_I,Basket Size > 10,2242,0.0243,0.1213,0.0404,0.1213

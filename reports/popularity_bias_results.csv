@@ -1,0 +1,10 @@
+model,model_key,top_10_pct_popularity_bias_pct,catalog_coverage_pct,diversity_ild,novelty_score
+MODEL A: Global Popularity,MODEL_A,100.0,1.1,0.9073,8.1272
+MODEL B: Standard MBA,MODEL_B,95.5,7.57,0.7072,9.0081
+MODEL C: MBA + Personalization,MODEL_C,96.14,8.18,0.7179,8.9674
+MODEL D: MBA + Personalization + Recency,MODEL_D,96.46,8.26,0.7273,8.956
+MODEL E: MBA + Personalization + Complementarity,MODEL_E,96.03,8.13,0.7597,8.9439
+MODEL F: MBA + Personalization + Redundancy,MODEL_F,96.24,8.21,0.7373,8.9592
+MODEL G: MBA + Pers + Recency + Comp,MODEL_G,96.11,8.21,0.7486,8.952
+MODEL H: Full Adaptive Model,MODEL_H,96.04,8.18,0.7526,8.9567
+MODEL I: Full Adaptive + Context,MODEL_I,96.07,8.21,0.7575,8.9514

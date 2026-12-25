@@ -1,0 +1,13 @@
+# Pinned Reproducibility Dependency Lock File
+pandas==2.2.3
+numpy==2.2.3
+openpyxl==3.1.5
+pyarrow==19.0.1
+scikit-learn==1.6.1
+mlxtend==0.23.4
+matplotlib==3.10.1
+seaborn==0.13.2
+scipy==1.15.2
+pytest==8.3.5
+streamlit==1.64.0
+plotly==7.1.0

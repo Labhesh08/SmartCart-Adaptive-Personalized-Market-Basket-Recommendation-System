@@ -1,0 +1,41 @@
+Invoice_No,SKU,Product_Name,Qty,Unit_Price,Customer_ID,Order_Date,Market
+INV2001,G101,Whole Milk 1 Gallon,1,3.89,501,2024-02-01 08:30:00,Store Central
+INV2001,G102,Farm Fresh Eggs 12-Pack,1,4.29,501,2024-02-01 08:30:00,Store Central
+INV2001,G103,Sourdough Artisanal Bread,1,4.5,501,2024-02-01 08:30:00,Store Central
+INV2001,G104,Salted Creamery Butter,1,3.99,501,2024-02-01 08:30:00,Store Central
+INV2002,G105,Italian Spaghetti Pasta 500g,2,1.99,502,2024-02-01 17:15:00,Store West
+INV2002,G106,Traditional Marinara Sauce,2,3.49,502,2024-02-01 17:15:00,Store West
+INV2002,G107,Grated Parmesan Cheese,1,5.29,502,2024-02-01 17:15:00,Store West
+INV2002,G108,Extra Virgin Olive Oil 750ml,1,11.99,502,2024-02-01 17:15:00,Store West
+INV2003,G109,Organic Bananas Bunch,1,1.89,503,2024-02-02 09:00:00,Store Central
+INV2003,G110,Crunchy Granola Cereal,1,4.99,503,2024-02-02 09:00:00,Store Central
+INV2003,G111,Greek Yogurt Vanilla 32oz,1,5.49,503,2024-02-02 09:00:00,Store Central
+INV2003,G112,Ground Dark Roast Coffee 12oz,1,8.99,503,2024-02-02 09:00:00,Store Central
+INV2004,G101,Whole Milk 1 Gallon,2,3.89,504,2024-02-02 12:10:00,Store North
+INV2004,G102,Farm Fresh Eggs 12-Pack,1,4.29,504,2024-02-02 12:10:00,Store North
+INV2004,G103,Sourdough Artisanal Bread,1,4.5,504,2024-02-02 12:10:00,Store North
+INV2005,G105,Italian Spaghetti Pasta 500g,3,1.99,505,2024-02-03 18:40:00,Store Central
+INV2005,G106,Traditional Marinara Sauce,2,3.49,505,2024-02-03 18:40:00,Store Central
+INV2005,G107,Grated Parmesan Cheese,1,5.29,505,2024-02-03 18:40:00,Store Central
+INV2006,G109,Organic Bananas Bunch,2,1.89,506,2024-02-04 10:25:00,Store West
+INV2006,G111,Greek Yogurt Vanilla 32oz,1,5.49,506,2024-02-04 10:25:00,Store West
+INV2006,G112,Ground Dark Roast Coffee 12oz,1,8.99,506,2024-02-04 10:25:00,Store West
+INV2007,G101,Whole Milk 1 Gallon,1,3.89,501,2024-02-05 08:15:00,Store Central
+INV2007,G103,Sourdough Artisanal Bread,1,4.5,501,2024-02-05 08:15:00,Store Central
+INV2007,G104,Salted Creamery Butter,1,3.99,501,2024-02-05 08:15:00,Store Central
+INV2008,G105,Italian Spaghetti Pasta 500g,1,1.99,507,2024-02-06 16:50:00,Store North
+INV2008,G106,Traditional Marinara Sauce,1,3.49,507,2024-02-06 16:50:00,Store North
+INV2008,G108,Extra Virgin Olive Oil 750ml,1,11.99,507,2024-02-06 16:50:00,Store North
+INV2009,G101,Whole Milk 1 Gallon,1,3.89,508,2024-02-07 09:50:00,Store Central
+INV2009,G102,Farm Fresh Eggs 12-Pack,2,4.29,508,2024-02-07 09:50:00,Store Central
+INV2009,G104,Salted Creamery Butter,1,3.99,508,2024-02-07 09:50:00,Store Central
+INV2010,G109,Organic Bananas Bunch,1,1.89,509,2024-02-08 11:20:00,Store West
+INV2010,G110,Crunchy Granola Cereal,1,4.99,509,2024-02-08 11:20:00,Store West
+INV2010,G111,Greek Yogurt Vanilla 32oz,2,5.49,509,2024-02-08 11:20:00,Store West
+INV2011,G105,Italian Spaghetti Pasta 500g,2,1.99,510,2024-02-09 19:10:00,Store Central
+INV2011,G106,Traditional Marinara Sauce,1,3.49,510,2024-02-09 19:10:00,Store Central
+INV2011,G107,Grated Parmesan Cheese,1,5.29,510,2024-02-09 19:10:00,Store Central
+INV2011,G108,Extra Virgin Olive Oil 750ml,1,11.99,510,2024-02-09 19:10:00,Store Central
+INV2012,G101,Whole Milk 1 Gallon,1,3.89,511,2024-02-10 14:00:00,Store North
+INV2012,G102,Farm Fresh Eggs 12-Pack,1,4.29,511,2024-02-10 14:00:00,Store North
+INV2012,G103,Sourdough Artisanal Bread,1,4.5,511,2024-02-10 14:00:00,Store North

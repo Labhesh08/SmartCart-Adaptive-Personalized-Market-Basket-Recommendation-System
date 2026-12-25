@@ -1,0 +1,11 @@
+{
+  "association_weight": 0.5,
+  "personal_weight": 0.2,
+  "recency_weight": 0.15,
+  "complementarity_weight": 0.1,
+  "redundancy_weight": 0.05,
+  "lambda": 0.01,
+  "support_threshold": 0.008,
+  "confidence_threshold": 0.1,
+  "lift_threshold": 1.0
+}

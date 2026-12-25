@@ -1,0 +1,4 @@
+requests_count,mean_latency_ms,median_latency_ms,p95_latency_ms,max_latency_ms,error_rate_pct
+10,0.813,0.716,1.201,1.24,0.0
+50,0.946,0.993,1.387,1.711,0.0
+100,1.015,0.997,1.806,2.967,0.0

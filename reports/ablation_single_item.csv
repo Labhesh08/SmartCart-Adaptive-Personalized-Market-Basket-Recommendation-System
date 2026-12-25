@@ -1,0 +1,10 @@
+model,model_key,single_item_count,precision@5,recall@5,f1@5,hitrate@5
+MODEL A: Global Popularity,MODEL_A,242,0.0041,0.0207,0.0069,0.0207
+MODEL B: Standard MBA,MODEL_B,242,0.0041,0.0207,0.0069,0.0207
+MODEL C: MBA + Personalization,MODEL_C,242,0.0041,0.0207,0.0069,0.0207
+MODEL D: MBA + Personalization + Recency,MODEL_D,242,0.0041,0.0207,0.0069,0.0207
+MODEL E: MBA + Personalization + Complementarity,MODEL_E,242,0.0041,0.0207,0.0069,0.0207
+MODEL F: MBA + Personalization + Redundancy,MODEL_F,242,0.0041,0.0207,0.0069,0.0207
+MODEL G: MBA + Pers + Recency + Comp,MODEL_G,242,0.0041,0.0207,0.0069,0.0207
+MODEL H: Full Adaptive Model,MODEL_H,242,0.0041,0.0207,0.0069,0.0207
+MODEL I: Full Adaptive + Context,MODEL_I,242,0.0041,0.0207,0.0069,0.0207

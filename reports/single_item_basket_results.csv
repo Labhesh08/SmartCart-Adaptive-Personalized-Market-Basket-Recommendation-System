@@ -1,0 +1,6 @@
+model_name,model_type,single_item_baskets_count,precision@5,recall@5,f1@5,hitrate@5
+MODEL A: Global Popularity,MODEL_A,242,0.0041,0.0207,0.0069,0.0207
+MODEL B: Standard MBA (Confidence),MODEL_B,242,0.0041,0.0207,0.0069,0.0207
+MODEL E: Personalized MBA,MODEL_E,242,0.0041,0.0207,0.0069,0.0207
+MODEL F: Personalized MBA + Recency,MODEL_F,242,0.0041,0.0207,0.0069,0.0207
+MODEL G: Adaptive Basket Completion,MODEL_G,242,0.0041,0.0207,0.0069,0.0207
