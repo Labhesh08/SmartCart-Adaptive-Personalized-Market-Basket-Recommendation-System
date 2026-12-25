@@ -1,9 +1,13 @@
 # SmartCart — Adaptive Personalized Market Basket Recommendation System
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://smartcartbasket.streamlit.app/)
+
+**Live Demo:** [https://smartcartbasket.streamlit.app/](https://smartcartbasket.streamlit.app/)
+
 An end-to-end, research-oriented Machine Learning and Retail Analytics platform combining **Association Rule Mining (Apriori & FP-Growth)** with a **multi-signal Adaptive Personalized Ranking Framework**, delivered through a dual-portal **Streamlit** web application with **Universal Dataset Upload** and transparent, rule-grounded explanations.
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Community%20Cloud-FF4B4B.svg)](https://streamlit.io/cloud)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Community%20Cloud-FF4B4B.svg)](https://smartcartbasket.streamlit.app/)
 [![ML](https://img.shields.io/badge/ML-mlxtend%20%7C%20FP--Growth%20%7C%20Apriori-orange.svg)](http://rasbt.github.io/mlxtend/)
 
 ---
@@ -486,6 +490,8 @@ pytest tests/
 ---
 
 ## Streamlit Community Cloud Deployment
+
+**Live Application:** [https://smartcartbasket.streamlit.app/](https://smartcartbasket.streamlit.app/)
 
 1. Push this repository to GitHub (`main` branch).
 2. Go to [share.streamlit.io](https://share.streamlit.io/) and click **New app**.
